@@ -111,6 +111,8 @@
 
   function userId() { return (session && session.user && session.user.id) || null; }
 
+  loadSession();
+
   window.NABDAPI = {
     login: login, signup: signup, logout: logout, me: me,
     rest: rest, rpc: rpc, loadSession: loadSession, refresh: refresh,
