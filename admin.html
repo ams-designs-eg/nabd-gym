@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0C0D10">
+<meta name="robots" content="noindex,nofollow">
+<title>لوحة إدارة نبض جيم</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23C8FA4B'/%3E%3Cpath d='M8 12v8M12 9v14M16 13v6M20 9v14M24 12v8' stroke='%230C0D10' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body class="admin">
+
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">ن</span>
+    <span><b>لوحة إدارة نبض جيم</b><small>NABD GYM · ADMIN</small></span>
+  </div>
+  <button class="btn btn--sm btn--ghost" id="logoutBtn" hidden>خروج</button>
+</header>
+
+<!-- login -->
+<div id="loginView">
+  <div class="login-wrap">
+    <div class="panel">
+      <h3>دخول إدارة النادي</h3>
+      <p class="muted" style="font-size:12.5px">بحساب المدير فقط — نفس اسم المستخدم وكلمة السر بتاعتك في التطبيق.</p>
+      <form id="adminLogin" novalidate>
+        <div class="field2"><label>اسم المستخدم</label><input id="adUser" autocapitalize="none" autocomplete="username" placeholder="admin"></div>
+        <div class="field2"><label>كلمة السر</label><input id="adPass" type="password" autocomplete="current-password" placeholder="••••••••"></div>
+        <div class="err" id="adErr" role="alert"></div>
+        <button class="btn" type="submit" id="adBtn" style="width:100%;margin-top:14px">دخول</button>
+      </form>
+    </div>
+    <p class="foot-note">الحساب اللي مش مدير مش هيقدر يفتح اللوحة.</p>
+  </div>
+</div>
+
+<!-- dashboard -->
+<div id="dashView" hidden>
+  <div class="wrap">
+    <div class="kpis" id="kpis"></div>
+    <div class="tabs">
+      <button class="on" data-view="members">الأعضاء</button>
+      <button data-view="bookings">حجوزات النهارده</button>
+      <button data-view="resets">طلبات كلمة السر</button>
+    </div>
+    <div class="panel" id="panel"></div>
+  </div>
+</div>
+
+<div class="sheet" id="sheet"><div class="sheet__b" id="sheetBody"></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="assets/config.js"></script>
+<script src="assets/api.js"></script>
+<script src="assets/admin.js"></script>
+</body>
+</html>
