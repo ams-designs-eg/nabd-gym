@@ -342,3 +342,6 @@ body.admin{display:block;background:#07080A;padding:0}
 .login-wrap{max-width:400px;margin:8vh auto;padding:0 16px}
 .tmp{background:var(--surface-2);border:1px dashed var(--lime);border-radius:12px;padding:12px;text-align:center;
   font-family:var(--disp);font-size:19px;color:var(--lime);letter-spacing:.06em;margin:12px 0;direction:ltr}
+
+/* hidden must win over display:flex on .app/.auth */
+[hidden]{display:none!important}
